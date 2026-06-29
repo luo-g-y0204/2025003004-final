@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.example.bookshelf.app-debug-4:/drawable_cover_pingfandeshijie.png.flat",
+        "source": "com.example.bookshelf.app-main-6:/drawable/cover_pingfandeshijie.png"
+    },
+    {
+        "merged": "com.example.bookshelf.app-debug-4:/drawable_cover_hongloumeng.png.flat",
+        "source": "com.example.bookshelf.app-main-6:/drawable/cover_hongloumeng.png"
+    },
+    {
+        "merged": "D:\\Android\\Gradle\\daemon\\8.6\\com.example.bookshelf.app-debug-4:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "D:\\Android\\Gradle\\daemon\\8.6\\com.example.bookshelf.app-main-6:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.bookshelf.app-debug-4:/drawable_cover_shuihuzhuan.png.flat",
+        "source": "com.example.bookshelf.app-main-6:/drawable/cover_shuihuzhuan.png"
+    },
+    {
+        "merged": "com.example.bookshelf.app-debug-4:/drawable_cover_santi.png.flat",
+        "source": "com.example.bookshelf.app-main-6:/drawable/cover_santi.png"
+    },
+    {
+        "merged": "D:\\Android\\Gradle\\daemon\\8.6\\com.example.bookshelf.app-debug-4:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "D:\\Android\\Gradle\\daemon\\8.6\\com.example.bookshelf.app-main-6:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.bookshelf.app-debug-4:/drawable_cover_sanguoyanyi.png.flat",
+        "source": "com.example.bookshelf.app-main-6:/drawable/cover_sanguoyanyi.png"
+    },
+    {
+        "merged": "D:\\Android\\Gradle\\daemon\\8.6\\com.example.bookshelf.app-debug-4:\\xml_network_security_config.xml.flat",
+        "source": "D:\\Android\\Gradle\\daemon\\8.6\\com.example.bookshelf.app-main-6:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "com.example.bookshelf.app-debug-4:/drawable_cover_weicheng.png.flat",
+        "source": "com.example.bookshelf.app-main-6:/drawable/cover_weicheng.png"
+    },
+    {
+        "merged": "com.example.bookshelf.app-debug-4:/drawable_cover_luotuoxiangzi.png.flat",
+        "source": "com.example.bookshelf.app-main-6:/drawable/cover_luotuoxiangzi.png"
+    },
+    {
+        "merged": "com.example.bookshelf.app-debug-4:/drawable_cover_huozhe.png.flat",
+        "source": "com.example.bookshelf.app-main-6:/drawable/cover_huozhe.png"
+    },
+    {
+        "merged": "D:\\Android\\Gradle\\daemon\\8.6\\com.example.bookshelf.app-debug-4:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "D:\\Android\\Gradle\\daemon\\8.6\\com.example.bookshelf.app-main-6:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "D:\\Android\\Gradle\\daemon\\8.6\\com.example.bookshelf.app-debug-4:\\drawable_ic_launcher_background.xml.flat",
+        "source": "D:\\Android\\Gradle\\daemon\\8.6\\com.example.bookshelf.app-main-6:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.bookshelf.app-debug-4:/drawable_cover_xiyouji.png.flat",
+        "source": "com.example.bookshelf.app-main-6:/drawable/cover_xiyouji.png"
+    },
+    {
+        "merged": "com.example.bookshelf.app-debug-4:/drawable_cover_nahan.png.flat",
+        "source": "com.example.bookshelf.app-main-6:/drawable/cover_nahan.png"
+    }
+]

@@ -1,0 +1,52 @@
+package com.example.bookshelf.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Theme Colors
+val LightPrimary = Color(0xFF4A6741)
+val LightOnPrimary = Color(0xFFFFFFFF)
+val LightPrimaryContainer = Color(0xFFCCEFBD)
+val LightOnPrimaryContainer = Color(0xFF072100)
+val LightSecondary = Color(0xFF54634D)
+val LightOnSecondary = Color(0xFFFFFFFF)
+val LightSecondaryContainer = Color(0xFFD7E8CC)
+val LightOnSecondaryContainer = Color(0xFF121F0E)
+val LightTertiary = Color(0xFF39656C)
+val LightOnTertiary = Color(0xFFFFFFFF)
+val LightTertiaryContainer = Color(0xFFBCEBF3)
+val LightOnTertiaryContainer = Color(0xFF001F23)
+val LightBackground = Color(0xFFF8FBF0)
+val LightOnBackground = Color(0xFF1A1C18)
+val LightSurface = Color(0xFFF8FBF0)
+val LightOnSurface = Color(0xFF1A1C18)
+val LightSurfaceVariant = Color(0xFFDFE4D7)
+val LightOnSurfaceVariant = Color(0xFF43483F)
+val LightError = Color(0xFFBA1A1A)
+val LightOnError = Color(0xFFFFFFFF)
+
+// Dark Theme Colors
+val DarkPrimary = Color(0xFFB0D3A3)
+val DarkOnPrimary = Color(0xFF1D3716)
+val DarkPrimaryContainer = Color(0xFF334F2B)
+val DarkOnPrimaryContainer = Color(0xFFCCEFBD)
+val DarkSecondary = Color(0xFFBBCBB1)
+val DarkOnSecondary = Color(0xFF273422)
+val DarkSecondaryContainer = Color(0xFF3D4B37)
+val DarkOnSecondaryContainer = Color(0xFFD7E8CC)
+val DarkTertiary = Color(0xFFA1CED7)
+val DarkOnTertiary = Color(0xFF00363C)
+val DarkTertiaryContainer = Color(0xFF1F4D53)
+val DarkOnTertiaryContainer = Color(0xFFBCEBF3)
+val DarkBackground = Color(0xFF1A1C18)
+val DarkOnBackground = Color(0xFFE2E3DB)
+val DarkSurface = Color(0xFF1A1C18)
+val DarkOnSurface = Color(0xFFE2E3DB)
+val DarkSurfaceVariant = Color(0xFF43483F)
+val DarkOnSurfaceVariant = Color(0xFFC3C8BB)
+val DarkError = Color(0xFFFFB4AB)
+val DarkOnError = Color(0xFF690005)
+
+// Status Colors
+val ColorReading = Color(0xFF2196F3)
+val ColorFinished = Color(0xFF4CAF50)
+val ColorWantToRead = Color(0xFFFF9800)
